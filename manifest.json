@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "File Docker",
+  "version": "1.0",
+  "description": "A minimalist file docker to store and inject files.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open Docker"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+X",
+        "mac": "Alt+X"
+      },
+      "description": "Open File Docker"
+    }
+  }
+}
